@@ -1,0 +1,30 @@
+{
+  "name": "APopPay",
+  "symbol": "APOPP",
+  "description": "AI-Designed Solana Micro-Payment Protocol. 0.2-second instant tipping and non-custodial digital payments anywhere on blogs and social networks.",
+  "image": "https://raw.githubusercontent.com/phtea7777/apopp-assets/main/apopp-logo.png",
+  "attributes": [
+    {
+      "trait_type": "Protocol",
+      "value": "Solana Micro-Payment"
+    },
+    {
+      "trait_type": "Designed By",
+      "value": "AI & Core Team"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/phtea7777/apopp-assets/main/apopp-logo.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  },
+  "extensions": {
+    "website": "https://apoppay.com",
+    "twitter": "https://x.com/apoppay",
+    "description": "APopPay (APOPP) is a decentralized micro-payment protocol on Solana built for instantaneous 0.2s content tipping and non-custodial peer-to-peer micropayments."
+  }
+}
