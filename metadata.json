@@ -24,7 +24,7 @@
   },
   "extensions": {
     "website": "https://apoppay.org",
-    "twitter": "https://x.com/apoppay",
+    "twitter": "https://x.com/apoppayorg",
     "description": "APopPay (APOPP) is a decentralized micro-payment protocol on Solana built for instantaneous 0.2s content tipping and non-custodial peer-to-peer micropayments."
   }
 }
